@@ -1,0 +1,122 @@
+/* Password Protection Div */
+#passwordProtected {
+    position: fixed;
+    left: 80px;
+    top: 10px;
+
+    width: 1000px;
+    height: 500px;
+
+    background-color: rgb(255, 178, 178);
+}
+
+#passwordProtected label {
+    display: block;
+    text-align: center;
+}
+
+#password {
+	width: 80%;
+    text-align: center;
+}
+
+#stuff {
+    margin-top: 200px;
+}
+
+#enter { 
+    width: 81%;
+    margin-top: 5px;
+
+    background-color: #008cba;
+	color: white;
+	border: none;
+	border-radius: 0.3125em;
+}
+
+#passwordProtected p {
+    color: red;
+    display: none;
+}
+
+/* USER INPUTS */
+#userInputs {
+	width: 90%;
+    text-align: center;
+}
+
+#userInputs label {
+    display: block;
+    text-align: left;
+    padding-left: 15px;
+}
+
+#query {
+	width: 80%;
+	padding: 0.625em;
+	margin: 10px auto;
+
+	border: 1px solid #ddd;
+	border-radius: 0.25em;
+}
+
+#search { 
+    background-color: #008cba;
+	color: white;
+	border: none;
+	border-radius: 0.3125em;
+	
+    cursor: pointer;
+
+    padding: 0.625em 1.25em;
+	margin-top: 5px;
+    margin-left: 5px;
+}
+
+.errorMessage {
+    color: red;
+    display: none;
+}
+
+/* BOOK DISPLAY */
+#bookDisplay {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+    text-align: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    background-color: #c5effc;
+    border-radius: 2%;
+
+    max-width: 1000px;
+    margin: 50px;
+    padding: 25px 20px;
+}
+
+#bookImage {
+    order: 1;
+}
+
+#bookImage img {
+    width: 300px;
+    height: auto;
+}
+
+#bookInfo {
+    order: 2;
+    max-width: 600px;
+    text-align: left;
+}
+
+#bookInfo h2 {
+    margin-bottom: 0;
+}
+
+#bookInfo h3 {
+    font-weight: lighter;
+    font-style: italic;
+    margin-top: 0;
+}

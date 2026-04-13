@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="styles.css" />
+        <title>Find Book Info!</title>
+    </head>
+    <body>
+        <header>
+            <h1>Find Book Information by ISBN~</h1>
+        </header>
+        <main>
+            <div id="passwordProtected">
+                <div id="stuff">
+                    <label for="password">Stop! Before continuing you must enter a password:</p>
+                    <input id="password" name="password" type="text">
+                
+                    <button id="enter" type="button">Enter</button>
+                    <p id="passError">* Password Incorrect</p>
+                </div>
+            </div>
+            <!-- USER INPUTS -->
+            <form id="userInputs">
+                <label for="query">Type the ISBN here:</label>
+                <input id="query" name="name" type="text">
+
+                <button id="search" type="button">Search</button>
+
+                <p class="errorMessage" id="noBookMatch">* Unable to find a book that matches that ISBN.</p>
+                <p class="errorMessage" id="fetchError">* Error fetching your request.</p>    
+            </form>
+
+            <!-- DISPLAY BOOK INFO HERE -->
+            <section id="bookDisplay">
+                <section id="bookImage">
+
+                </section>
+                <section id=bookInfo>
+                    
+                </section>
+            </section>
+        </main>
+        <footer>
+            <script src="script.js"></script>
+        </footer>
+    </body>
+</html> 
